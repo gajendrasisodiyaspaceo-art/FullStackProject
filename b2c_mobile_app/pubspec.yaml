@@ -1,0 +1,52 @@
+name: b2c_mobile_app
+description: "Premium B2C eCommerce mobile app with luxury dark theme"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  dio: ^5.7.0
+  flutter_secure_storage: ^9.2.4
+  shared_preferences: ^2.3.4
+  google_fonts: ^6.2.1
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  pin_code_fields: ^8.0.1
+  flutter_svg: ^2.0.16
+  intl: ^0.19.0
+  carousel_slider: ^5.0.0
+  image_picker: ^1.1.2
+  firebase_core: ^3.12.1
+  firebase_messaging: ^15.2.4
+  flutter_local_notifications: ^18.0.1
+  app_links: ^6.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/app_icon.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/app_icon.png"
+    background_color: "#0A0A0A"
+    theme_color: "#C5A355"
+  macos:
+    generate: true
+    image_path: "assets/app_icon.png"
+
+flutter:
+  uses-material-design: true
